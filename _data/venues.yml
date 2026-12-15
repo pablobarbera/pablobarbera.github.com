@@ -1,0 +1,64 @@
+# Journal abbreviation (bib `abbr`) -> journal homepage. Used to link the
+# venue badge on each publication. Only venues Pablo has published in.
+"Nature":
+  url: https://www.nature.com/
+"Science":
+  url: https://www.science.org/
+"PNAS":
+  url: https://www.pnas.org/
+"Nat. Hum. Behav.":
+  url: https://www.nature.com/nathumbehav/
+"Sci. Adv.":
+  url: https://www.science.org/journal/sciadv
+"PNAS Nexus":
+  url: https://academic.oup.com/pnasnexus
+"J. Politics":
+  url: https://www.journals.uchicago.edu/journals/jop
+"Sociol. Sci.":
+  url: https://sociologicalscience.com/
+"PSRM":
+  url: https://www.cambridge.org/core/journals/political-science-research-and-methods
+"IJPP":
+  url: https://journals.sagepub.com/home/ppx
+"EJPR":
+  url: https://ejpr.onlinelibrary.wiley.com/
+"QJPS":
+  url: https://www.nowpublishers.com/QJPS
+"Polit. Anal.":
+  url: https://www.cambridge.org/core/journals/political-analysis
+"POQ":
+  url: https://academic.oup.com/poq
+"Sage Open":
+  url: https://journals.sagepub.com/home/sgo
+"APSR":
+  url: https://www.cambridge.org/core/journals/american-political-science-review
+"Polit. Psychol.":
+  url: https://onlinelibrary.wiley.com/journal/14679221
+"ISQ":
+  url: https://academic.oup.com/isq
+"Polit. Behav.":
+  url: https://link.springer.com/journal/11109
+"RIS":
+  url: https://revintsociologia.revistas.csic.es/
+"J. Commun.":
+  url: https://academic.oup.com/joc
+"Soc. Media Soc.":
+  url: https://journals.sagepub.com/home/sms
+"Rev. Estud. Polít.":
+  url: https://www.cepc.gob.es/publicaciones/revistas/revista-de-estudios-politicos
+"Psychol. Sci.":
+  url: https://journals.sagepub.com/home/pss
+"PLOS ONE":
+  url: https://journals.plos.org/plosone/
+"JCMC":
+  url: https://academic.oup.com/jcmc
+"SSCR":
+  url: https://journals.sagepub.com/home/ssc
+"Ital. Polit. Sci. Rev.":
+  url: https://www.cambridge.org/core/journals/italian-political-science-review
+"Crime Law Soc. Change":
+  url: https://link.springer.com/journal/10611
+"REIS":
+  url: https://www.reis.cis.es/
+"Polit. Gend.":
+  url: https://www.cambridge.org/core/journals/politics-and-gender

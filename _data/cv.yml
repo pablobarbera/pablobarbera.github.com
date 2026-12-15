@@ -1,0 +1,102 @@
+cv:
+  name: Pablo Barberá
+  label: Computational Political Scientist
+  email: pablo.barbera@nyu.edu
+  location: San Mateo, CA
+  image: ""
+  summary: Computational political scientist. Research on social media and politics.
+
+  social_networks:
+    - network: GitHub
+      username: pablobarbera
+
+  address:
+    city: San Mateo
+    region: California
+    countryCode: US
+
+  sections:
+    Education:
+      - institution: New York University
+        location: New York, NY
+        area: Political Science
+        studyType: PhD
+        start_date: 2015
+        end_date: 2015
+
+      - institution: European University Institute
+        location: Florence, Italy
+        area: Political Science
+        studyType: Master of Research
+        start_date: 2010
+        end_date: 2010
+
+      - institution: Pompeu Fabra University
+        location: Barcelona, Spain
+        area: Political and Social Sciences
+        studyType: MA
+        start_date: 2009
+        end_date: 2009
+
+      - institution: Pompeu Fabra University
+        location: Barcelona, Spain
+        area: Political Science and Administration
+        studyType: BA
+        start_date: 2008
+        end_date: 2008
+
+    Experience:
+      - company: Meta
+        position: Applied Scientist & Engineer, Threads Trust & Safety
+        location: San Mateo, CA
+        start_date: 2026
+        end_date: ""
+
+      - company: Meta
+        position: Research Scientist, Computational Social Science team
+        location: San Mateo, CA
+        start_date: 2019
+        end_date: 2026
+
+      - company: University of Southern California
+        position: Associate Professor (with tenure), Political Science and International Relations
+        location: Los Angeles, CA
+        start_date: 2020
+        end_date: 2023
+
+      - company: University of Southern California
+        position: Assistant Professor, Political Science and International Relations
+        location: Los Angeles, CA
+        start_date: 2016
+        end_date: 2020
+
+      - company: London School of Economics and Political Science
+        position: Assistant Professor of Computational Social Science, Department of Methodology
+        location: London, UK
+        start_date: 2018
+        end_date: 2019
+
+      - company: New York University
+        position: Moore-Sloan Postdoctoral Fellow, Center for Data Science
+        location: New York, NY
+        start_date: 2015
+        end_date: 2016
+
+    Awards:
+      - title: Warren Miller Article Award
+        awarder: Society for Political Methodology
+        date: 2016
+        summary: Best article published in Political Analysis in 2015.
+
+      - title: Best Information Technology & Politics Article Award
+        awarder: American Political Science Association
+        date: 2016
+        summary: Best published article about information technology and politics in 2015.
+
+      - title: Franklin L. Burdette / Pi Sigma Alpha Award
+        awarder: American Political Science Association
+        date: 2016
+
+      - title: Warren Miller Prize
+        awarder: Society for Political Methodology
+        date: 2016

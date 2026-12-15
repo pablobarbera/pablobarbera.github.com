@@ -1,0 +1,12 @@
+# this file contains the social media links and usernames of the author
+# the socials will be displayed in the order they are defined here
+# for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
+cv_pdf: /assets/pdf/cv_barbera.pdf # path to your CV PDF file
+email: pablo.barbera@nyu.edu # your email address
+# rss_icon: true # comment this line to hide the RSS icon
+scholar_userid: jGLKJUoAAAAJ # your Google Scholar ID
+github_username: pablobarbera # your GitHub username
+custom_social: # Threads is not a built-in platform in jekyll-socials, so it is added as a custom social (2026-11-15)
+  logo: /assets/img/threads.svg # local copy of the Simple Icons "threads" logo (see assets/img/threads.svg)
+  title: Threads
+  url: https://www.threads.com/@pablobarbera

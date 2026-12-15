@@ -1,0 +1,113 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+@charset "utf-8";
+
+/* Built-in Sass modules you’ll likely use across partials */
+@use "sass:math";
+@use "sass:string";
+
+/* Configure your design tokens BEFORE loading any of your partials.
+   Make sure `_sass/_variables.scss` declares `$max-content-width: 72rem !default;` */
+@use "variables" with (
+  $max-content-width: {{ site.max_width | default:  "930px" }}
+);
+
+/* Your project partials — convert these files to `@use "variables";`
+   (or `@use "variables" as *;`) inside each file and qualify variables if needed. */
+@use "themes";
+@use "layout";
+
+// Core styles organized by usage
+@use "typography";
+@use "navbar";
+@use "footer";
+@use "blog";
+@use "publications";
+@use "components";
+@use "utilities";
+
+// Other specialized styles
+@use "tabs";
+@use "teachings";
+@use "typograms";
+
+/* ---------------------------------------------------------------------------
+   LOCAL OVERRIDE — Pablo Barberá site only (added 2026-11-15).
+   This file shadows `assets/css/main.scss` from the `al_folio_core` gem
+   version 1.0.15 (SHA256 of the upstream file:
+   437c6c911c596391413e435dc0ea7095e682e85c572c1fd3fff69f9597455b3e).
+   Everything above this block is byte-identical to upstream. Only the
+   rules below are added; no upstream rule was edited or removed.
+   Why: the Threads logo is a `custom_social` in `_data/socials.yml`, so
+   jekyll-socials renders it as `<svg><image .../></svg>` with no
+   width/height, and the theme sizes it in `_sass/_components.scss` as
+   `svg { width: 3.5rem; height: 4rem; margin-bottom: 0.5rem; }` with the
+   3.5rem image pinned to the TOP of that 4rem box. The font icons
+   (CV, email, Scholar, GitHub) sit on the text baseline, so the Threads
+   glyph's bottom landed ~1rem above the baseline — measured on the
+   2026-11-15 screenshot as ~35px too high — while its circle fills the
+   whole 3.5rem square and reads larger than its neighbours. The rules
+   below make the svg box square, put its bottom margin edge on the
+   baseline (margin-bottom: 0, same as the font icons), and size the
+   circle to 1.6rem to match the email/Scholar glyphs (halved again 2026-11-15,
+   round 4: homepage icons ~50% smaller — see the block appended below). Same selector as the theme rule, placed later in
+   the cascade, so it wins on equal specificity. Scoped to
+   `.social .contact-icons` (the About-page row) only; the navbar social
+   row is disabled (`enable_navbar_social: false`) and unaffected.
+   Maintenance: after any `bundle update` of al_folio_core, run
+   `bundle exec al-folio upgrade overrides audit` (and
+   `... overrides diff assets/css/main.scss`) to check for upstream drift,
+   then commit the generated `.al-folio-overrides.yml`.
+   ------------------------------------------------------------------------- */
+.social .contact-icons a svg {
+  width: 1.6rem;
+  height: 1.6rem;
+  margin-bottom: 0;
+  vertical-align: baseline;
+
+  image {
+    width: 1.6rem;
+    height: 1.6rem;
+  }
+}
+
+/* -------------------------------------------------------------------------
+   Round 4 (2026-11-15): homepage social icons ~50% smaller, profile email
+   centred. Theme sizes `.social .contact-icons` at font-size 4rem (the
+   CV/email/Scholar/GitHub font icons scale with it) and `a img` at 3.2rem;
+   both are halved here. The Threads svg above is now 1.6rem (half of the
+   3.2rem set in the round-2 fix). `.profile .more-info` only exists on the
+   About page, so centring it here is page-scoped in effect.
+   ------------------------------------------------------------------------- */
+.social .contact-icons {
+  font-size: 2rem;
+}
+
+.social .contact-icons a img {
+  width: 1.6rem;
+  height: 1.6rem;
+  margin-bottom: 0.5rem;
+}
+
+.profile .more-info {
+  text-align: center;
+}
+
+/* -------------------------------------------------------------------------
+   Round 6 (2026-12-15): remove the footer bar entirely (copyright /
+   "Powered by Jekyll with al-folio" / "Hosted by GitHub Pages"), at
+   Pablo's request. The gem renders <footer class="fixed-bottom"> (or
+   sticky-bottom when footer_fixed is false) and reserves body
+   padding-bottom for it; both are neutralised here. footer_text in
+   _config.yml is left intact so the bar can be restored by deleting
+   these rules.
+   ------------------------------------------------------------------------- */
+footer.fixed-bottom,
+footer.sticky-bottom {
+  display: none;
+}
+
+body {
+  padding-bottom: 0;
+}
