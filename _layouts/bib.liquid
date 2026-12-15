@@ -1,26 +1,13 @@
 ---
 ---
 {% comment %}
-  LOCAL OVERRIDE — Pablo Barberá site only.
-  This file shadows `_layouts/bib.liquid` from the `al_folio_core` gem
-  version 1.0.15 (SHA256 of the upstream file:
-  f3c547969ef76219ca1eb21df09dce5a3daf32a1f491b1586f68e3213fa35f53).
-  It is byte-identical to upstream EXCEPT for two changes:
-  (1) the collapsible-abstract button label on the publications page reads
-  "Abstract" instead of the theme's built-in "Abs" (Pablo, 2026-11-15);
-  (2) the DOI button is labelled "Link" and points at the entry's `url`
-  field (the link from Pablo's CV) when present, falling back to
-  https://doi.org/<doi>; it renders when either field exists, so
-  url-only entries (e.g. book chapters) get a Link button too
-  (Pablo, 2026-12-15).
-  The button's class ("abstract") and the hidden abstract block are
-  unchanged, so the JavaScript toggle (assets/js/common.js, which selects
-  by class, not by label) works exactly as before. No other "Abs" label
-  exists anywhere in the gem (checked 2026-11-15).
-  Maintenance: after any `bundle update` of al_folio_core, run
-  `bundle exec al-folio upgrade overrides audit` (and
-  `... overrides diff _layouts/bib.liquid`) to check for upstream drift,
-  then commit the generated `.al-folio-overrides.yml`.
+  Local override of al_folio_core 1.0.15 `_layouts/bib.liquid`
+  (upstream SHA256 f3c54796...): identical to upstream except that
+  (1) the abstract button reads "Abstract" instead of "Abs", and
+  (2) the DOI button is labelled "Link" and points at the entry's
+  `url` field when present, falling back to https://doi.org/<doi>.
+  After `bundle update`, run
+  `bundle exec al-folio upgrade overrides audit` to check for drift.
 {% endcomment %}
 <div class="row">
   {% if site.enable_publication_thumbnails %}

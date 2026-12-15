@@ -1,25 +1,9 @@
 {% comment %}
-  LOCAL OVERRIDE — Pablo Barberá site only.
-  This file shadows `_includes/head.liquid` from the `al_folio_core` gem
-  version 1.0.15 (SHA256 of the upstream file:
-  4e49d3921c880e78cab0158eeca453794c97f5ba26d0f494695fa793e56303a6).
-  It is byte-identical to upstream EXCEPT for the Google Tag Manager snippet
-  added at the top of this file.
-  Why: al-folio v1.x has no native Google Tag Manager provider (its
-  `al_analytics` plugin supports GA4, Cronitor, Pirsch, Openpanel,
-  Cloudflare and Simple Analytics only), and there is no custom-head hook
-  in the gem. A local override is the documented route for site-specific
-  shell changes in a user site (see al-folio docs/ARCHITECTURE.md,
-  "Local overrides: your site vs. this repo").
-  Maintenance: after any `bundle update` of al_folio_core, run
-  `bundle exec al-folio upgrade overrides audit` (and
-  `... overrides diff _includes/head.liquid`) to check for upstream drift,
-  then commit the generated `.al-folio-overrides.yml`.
-  NOTE: only the GTM <head> script is included here. The GTM <noscript>
-  iframe that normally sits right after <body> was deliberately NOT added:
-  it would require a second override (_layouts/default.liquid) and only
-  affects visitors with JavaScript disabled, for whom GTM cannot run
-  anyway. See README-MIGRATION.md if full parity is ever wanted.
+  Local override of al_folio_core 1.0.15 `_includes/head.liquid`
+  (upstream SHA256 4e49d392...): identical to upstream except for the
+  Google Tag Manager snippet below, as al-folio has no native GTM
+  provider. After `bundle update`, run
+  `bundle exec al-folio upgrade overrides audit` to check for drift.
 {% endcomment %}
 
 <!-- Google Tag Manager -->

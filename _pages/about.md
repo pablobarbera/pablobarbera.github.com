@@ -10,11 +10,11 @@ profile:
   more_info: >
     <p>pablo.barbera@nyu.edu</p>
 
-selected_papers: false # no selected-papers list on the home page (removed 2026-11-15; the selected={true} flags in papers.bib are now inert)
+selected_papers: false
 social: true # includes social icons at the bottom of the page
 
 announcements:
-  enabled: false # news is listed inline below instead (year-only items from the CV)
+  enabled: false
 
 latest_posts:
   enabled: false # no blog on this site
